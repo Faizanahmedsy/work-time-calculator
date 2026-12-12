@@ -502,7 +502,7 @@ function TimeCalculator() {
                             <div className="text-[9px] font-medium text-gray-500">
                               developed by{" "}
                               <Link
-                                href="https://faizansaiyed.vercel.app/v-2"
+                                href="https://faizansaiyed.in"
                                 className="text-gray-400 hover:text-cyan-400 transition-colors"
                                 target="_blank"
                               >
